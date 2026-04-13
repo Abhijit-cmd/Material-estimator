@@ -1,4 +1,4 @@
-# ConstroMat — Construction Material Estimator
+#  Construction Material Estimator
 
 > Estimate construction materials instantly from floor area, or upload a blueprint and let AI extract the dimensions automatically.
 
